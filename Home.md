@@ -1,4 +1,5 @@
-# By [Eya Karaa](https://github.com/eyakaraa) and  [Sayeh Hiba](https://github.com/SayehHiba) 
+# By [Eya Karaa](https://github.com/eyakaraa),[Ferjani Maroua](https://github.com/marouaferjani) ,[Sayeh Hiba](https://github.com/SayehHiba) and [Hamzaoui Balkiss](https://github.com/balkissHamzaoui)
+
 FormaPlus is a web application for managing training provided by a center. backEnd part with springboot and frontEnd part with angular
 
 ## English 
